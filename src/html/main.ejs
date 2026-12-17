@@ -1,0 +1,45 @@
+<!DOCTYPE html>
+<html lang="ko">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Magam</title>
+    <style>
+      main {
+        display: flex;
+        flex-direction: column;
+        justify-content: center;
+        align-items: center;
+      }
+      .center {
+        display: flex;
+        align-items: center;
+      }
+    </style>
+  </head>
+  <body>
+    <main>
+      <h1>로그인에 성공 함.</h1>
+      <div>
+        <!-- <textarea name="obj" id="obj"><%= { items } %></textarea> -->
+        <div class="center">
+          <h2>1센터: &nbsp;</h2>
+          <h2><%= items.filter(i => i.centerNo === 1).length %>개 남음</h2>
+        </div>
+        <ol>
+          <% items.filter(i => i.centerNo === 1).map(item => { %>
+          <li><%= item.vendorNm %></li>
+          <% }) %>
+        </ol>
+        <span>2센터</span>
+        <ol>
+          <% items.filter(i => i.centerNo === 2).map(i => { %>
+          <li><%= i.vendorNm %></li>
+          <% }) %>
+        </ol>
+      </div>
+    </main>
+
+    <script></script>
+  </body>
+</html>
