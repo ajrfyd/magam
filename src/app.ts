@@ -5,6 +5,7 @@ import express from "express";
 import { login, log, getItems } from "./utils";
 import lmw from "./middlewares/login";
 import getData from "./middlewares/getData";
+import path from "path";
 // dotenv.config({ path: "./.env" });
 
 const app = express();
@@ -12,7 +13,7 @@ const app = express();
 app.use(express.urlencoded({ extended: true }));
 
 app.set("view engine", "ejs");
-app.set("views", "src/html");
+app.set("views", path.join(__dirname, "html"));
 
 const { PORT } = process.env;
 
