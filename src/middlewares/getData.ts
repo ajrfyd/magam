@@ -5,7 +5,7 @@ const getData: MiddlewareFnType = async (req, res, next) => {
   const { ok, token } = req;
 
   if (ok) {
-    const result = await getItems(token, 1000, "20261218");
+    const result = await getItems(token, 1000);
     req.items = result.contents;
   }
 
