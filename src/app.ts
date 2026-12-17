@@ -1,3 +1,4 @@
+/// <reference path="./d.ts" />
 import "dotenv/config";
 import dotenv from "dotenv";
 import express from "express";
